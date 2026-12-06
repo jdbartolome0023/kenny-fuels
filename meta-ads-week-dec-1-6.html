@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenny Fuels Meta Ads: Dec 1 to 6, 2026</title>
+<style>
+  :root {
+    --paper: #eeeae0;
+    --surface: #fbf9f4;
+    --surface-2: #f4f0e6;
+    --ink: #26241e;
+    --ink-2: #5c574b;
+    --ink-3: #948d7c;
+    --line: #d9d2c2;
+    --line-strong: #c4bba5;
+    --accent: #0e6e63;
+    --accent-soft: #dcebe8;
+    --accent-ink: #0a4f47;
+    --good: #2f7a4f;
+    --good-soft: #dfeee2;
+    --warn: #a8791f;
+    --warn-soft: #f3e9d2;
+    --crit: #a83f3f;
+    --crit-soft: #f3dfdc;
+    --shadow: 0 1px 2px rgba(38,36,30,0.06), 0 6px 16px rgba(38,36,30,0.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #17181a;
+      --surface: #1e201f;
+      --surface-2: #232522;
+      --ink: #ece8de;
+      --ink-2: #b9b2a0;
+      --ink-3: #7d7868;
+      --line: #34362f;
+      --line-strong: #454739;
+      --accent: #4fc2b0;
+      --accent-soft: #1c3733;
+      --accent-ink: #8fe0d2;
+      --good: #6bc48a;
+      --good-soft: #1f3327;
+      --warn: #e3b156;
+      --warn-soft: #3a2f1a;
+      --crit: #e2726a;
+      --crit-soft: #3a2321;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 20px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #17181a; --surface: #1e201f; --surface-2: #232522;
+    --ink: #ece8de; --ink-2: #b9b2a0; --ink-3: #7d7868;
+    --line: #34362f; --line-strong: #454739;
+    --accent: #4fc2b0; --accent-soft: #1c3733; --accent-ink: #8fe0d2;
+    --good: #6bc48a; --good-soft: #1f3327;
+    --warn: #e3b156; --warn-soft: #3a2f1a;
+    --crit: #e2726a; --crit-soft: #3a2321;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 20px rgba(0,0,0,0.35);
+  }
+  :root[data-theme="light"] {
+    --paper: #eeeae0; --surface: #fbf9f4; --surface-2: #f4f0e6;
+    --ink: #26241e; --ink-2: #5c574b; --ink-3: #948d7c;
+    --line: #d9d2c2; --line-strong: #c4bba5;
+    --accent: #0e6e63; --accent-soft: #dcebe8; --accent-ink: #0a4f47;
+    --good: #2f7a4f; --good-soft: #dfeee2;
+    --warn: #a8791f; --warn-soft: #f3e9d2;
+    --crit: #a83f3f; --crit-soft: #f3dfdc;
+    --shadow: 0 1px 2px rgba(38,36,30,0.06), 0 6px 16px rgba(38,36,30,0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .mono, .num, td.num, .tag, .chip {
+    font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  h1, h2, h3 {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    font-weight: 600;
+    text-wrap: balance;
+    color: var(--ink);
+    margin: 0;
+  }
+  .page { max-width: 940px; margin: 0 auto; padding: 40px 24px 80px; }
+  .masthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 22px; border-bottom: 2px solid var(--ink); margin-bottom: 28px; }
+  .masthead-title h1 { font-size: 28px; letter-spacing: -0.01em; }
+  .masthead-title .sub { color: var(--ink-2); font-size: 14.5px; margin-top: 6px; }
+  .meta-row { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 10px; font-size: 12.5px; color: var(--ink-3); }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 34px; }
+  .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 16px 14px; box-shadow: var(--shadow); }
+  .kpi .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); margin-bottom: 8px; }
+  .kpi .value { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+  .kpi .value.good { color: var(--good); }
+  .kpi .value.crit { color: var(--crit); }
+  .kpi .sub { font-size: 12px; color: var(--ink-2); margin-top: 4px; }
+
+  section { margin-bottom: 38px; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--line-strong); padding-bottom: 8px; }
+  .section-head h2 { font-size: 18px; }
+  .section-note { font-size: 12.5px; color: var(--ink-3); }
+
+  .gap-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; box-shadow: var(--shadow); }
+  .gap-group { margin-bottom: 20px; }
+  .gap-group:last-child { margin-bottom: 0; }
+  .gap-row { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+  .gap-row .rlabel { flex: 0 0 132px; font-size: 12px; color: var(--ink-2); }
+  .gap-row .track { flex: 1; background: var(--surface-2); border-radius: 4px; height: 20px; position: relative; overflow: hidden; }
+  .gap-row .fill { height: 100%; border-radius: 4px; }
+  .gap-row .fill.verified { background: var(--good); }
+  .gap-row .fill.platform { background: var(--warn); }
+  .gap-row .rval { flex: 0 0 90px; text-align: right; font-size: 12.5px; }
+  .gap-row .rmult { flex: 0 0 56px; text-align: right; font-size: 12px; font-weight: 700; color: var(--crit); }
+  .legend-mini { display: flex; gap: 16px; font-size: 11.5px; color: var(--ink-2); margin-top: 4px; }
+  .legend-mini .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-3); font-weight: 600; padding: 10px 14px; border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+  thead tr:first-child th { border-bottom: none; }
+  th.chgroup2 { text-align: center; font-size: 11.5px; letter-spacing: 0.06em; border-left: 1px solid var(--line-strong); }
+  th.chgroup2.prev { color: var(--ink-3); background: var(--surface-2); }
+  td.prevcol { border-left: 1px solid var(--line-strong); background: var(--surface-2); }
+  td.prevbg { background: var(--surface-2); }
+  td { padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; }
+  tr.total-row td { font-weight: 700; border-top: 1.5px solid var(--ink); background: var(--surface-2); }
+  .chip { font-size: 10px; padding: 2px 7px; border-radius: 20px; letter-spacing: 0.03em; font-weight: 600; }
+  .chip.watch { background: var(--warn-soft); color: var(--warn); }
+  .chip.excl { background: var(--warn-soft); color: var(--warn); }
+  .chip.good { background: var(--good-soft); color: var(--good); }
+  tr.excluded td { color: var(--ink-3); }
+  tr.excluded td.catname { text-decoration: line-through; text-decoration-color: var(--ink-3); }
+
+  .divbar-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px; box-shadow: var(--shadow); }
+  .divbar-row { display: grid; grid-template-columns: 150px 1fr 100px; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .divbar-row:last-child { margin-bottom: 0; }
+  .divbar-label { font-size: 12.5px; color: var(--ink-2); }
+  .divbar-track { position: relative; height: 26px; background: var(--surface-2); border-radius: 4px; }
+  .divbar-zero { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--ink-3); left: 50%; }
+  .divbar-fill { position: absolute; top: 3px; bottom: 3px; border-radius: 3px; }
+  .divbar-fill.pos { background: var(--good); left: 50%; }
+  .divbar-fill.neg { background: var(--crit); right: 50%; }
+  .divbar-val { font-size: 13px; text-align: right; font-weight: 600; }
+  .divbar-val.pos { color: var(--good); }
+  .divbar-val.neg { color: var(--crit); }
+  .divbar-range { font-size: 10.5px; color: var(--ink-3); text-align: right; margin-top: 1px; }
+
+  .tag { font-size: 9.5px; padding: 1px 6px; border-radius: 3px; font-weight: 700; letter-spacing: 0.03em; margin-left: 7px; vertical-align: 1px; }
+  .tag.verified { background: var(--good-soft); color: var(--good); }
+  .tag.platform { background: var(--warn-soft); color: var(--warn); }
+  .tag.na { background: var(--surface-2); color: var(--ink-3); }
+
+  .reco-list { display: flex; flex-direction: column; gap: 10px; counter-reset: reco; margin-bottom: 20px; }
+  .reco { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 13px 16px; box-shadow: var(--shadow); counter-increment: reco; position: relative; padding-left: 46px; }
+  .reco::before { content: counter(reco); position: absolute; left: 14px; top: 13px; font-family: Georgia, serif; font-weight: 700; color: var(--accent); font-size: 16px; }
+  .reco .rtitle { font-weight: 600; font-size: 13.5px; margin-bottom: 3px; }
+  .reco .rbody { font-size: 12.8px; color: var(--ink-2); }
+
+  .analysis-note { display: flex; gap: 12px; background: var(--accent-soft); border-radius: 8px; padding: 12px 16px; margin-top: 10px; font-size: 13px; color: var(--ink-2); line-height: 1.5; }
+  .analysis-note .al { flex: 0 0 auto; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); padding-top: 2px; }
+  .analysis-note strong { color: var(--ink); }
+
+  .footer { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; font-size: 12px; color: var(--ink-2); }
+  .footer h3 { font-size: 13px; margin-bottom: 10px; color: var(--ink); }
+  .footer ul { margin: 0; padding-left: 18px; }
+  .footer li { margin-bottom: 7px; }
+  .footer .foot-meta { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 11px; color: var(--ink-3); }
+
+  .guide-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 30px; box-shadow: var(--shadow); }
+  .guide-panel .guide-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-3); margin-bottom: 10px; }
+  .guide-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; font-size: 12.8px; color: var(--ink-2); }
+  .guide-row:last-child { margin-bottom: 0; }
+  .guide-row .tag { margin-left: 0; flex: 0 0 auto; margin-top: 1px; }
+  .guide-row b { color: var(--ink); }
+
+  .sub-head { font-size: 13px; font-weight: 600; margin: 18px 0 8px; color: var(--ink); }
+  .sub-head:first-child { margin-top: 0; }
+  .plain-list { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+  .plain-list li { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px; }
+  .plain-list .dchip { flex: 0 0 auto; font-family: ui-monospace, monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; background: var(--surface-2); color: var(--ink-3); padding: 2px 7px; border-radius: 3px; }
+  .plain-list b { color: var(--ink); }
+
+  @media (max-width: 720px) {
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .kpi-strip .kpi:last-child { grid-column: span 2; }
+    .masthead { flex-direction: column; }
+    .divbar-row { grid-template-columns: 100px 1fr 80px; }
+  }
+</style>
+<style>.read-list{margin:0;padding-left:18px}.read-list li{margin:0 0 6px}.read-list li:last-child{margin-bottom:0}</style></head>
+<body>
+<div class="page">
+  <div class="masthead"><div class="masthead-title">
+    <h1>Kenny Fuels Meta Ads</h1>
+    <div class="sub">Period report: real orders and profit vs. what the platform reports</div>
+    <div class="meta-row"><span>Period: <strong style="color:var(--ink)">Dec 1 &ndash; 6, 2026</strong></span><span>vs. the same days last month: <strong style="color:var(--ink)">Nov 1 &ndash; 6, 2026</strong></span><span>Prepared Dec 7, 2026</span></div>
+  </div></div>
+  <div class="kpi-strip">
+    <div class="kpi"><div class="label">Spend</div><div class="value">&euro;231.66</div><div class="sub">vs &euro;193.88 in Nov 1&ndash;6</div></div>
+    <div class="kpi"><div class="label">Purchases claimed <span class="tag platform" style="margin-left:4px;">META</span></div><div class="value">14</div><div class="sub">vs 66 in Nov 1&ndash;6</div></div>
+    <div class="kpi"><div class="label">Value claimed <span class="tag platform" style="margin-left:4px;">META</span></div><div class="value">&euro;4,988.94</div><div class="sub">vs &euro;28,045.07 in Nov 1&ndash;6</div></div>
+    <div class="kpi"><div class="label">Verified orders <span class="tag verified" style="margin-left:4px;">VERIFIED</span></div><div class="value">2 to 3</div><div class="sub">&euro;417.62 to &euro;725.99, vs 0 in Nov 1&ndash;6</div></div>
+    <div class="kpi"><div class="label">Real net <span class="tag verified" style="margin-left:4px;">VERIFIED</span></div><div class="value">-&euro;211.84 to -&euro;181.00</div><div class="sub">vs -&euro;193.88 in Nov 1&ndash;6</div></div>
+  </div>
+  <div class="guide-panel"><div class="guide-title">How to read the tags in this report</div>
+    <div class="guide-row"><span class="tag verified">VERIFIED</span><span>Comes from your actual WooCommerce orders. This is what genuinely shipped and got paid for. Where it is shown as a range, the lower figure counts only orders carrying an advertising tag and the higher figure also counts orders that arrived from a Facebook link.</span></div>
+    <div class="guide-row"><span class="tag platform">PLATFORM</span><span>Self-reported by Meta&rsquo;s own dashboard. Spend is reliable; the purchases and value Meta claims depend on each campaign&rsquo;s own counting setting, which this report checks against real orders.</span></div>
+  </div>
+  <section><div class="section-head"><h2>A note on how orders are counted</h2></div>
+    <div class="analysis-note"><span class="al">Note</span><span>An order counts as Meta-driven if it carries a Meta advertising tag <strong>or</strong> arrived from a Facebook link. That gives <strong>3 orders (&euro;725.99) for 1&ndash;6 December</strong> and <strong>none for 1&ndash;6 November</strong>, counted the same way in both. 2 of December&rsquo;s 3 carry an advertising tag (&euro;417.62), both tagged to Firewood | Sales; the third (&euro;308.37) came from a Facebook link. The two tagged orders are named deal bundles, not firewood products.</span></div>
+  </section>
+  <section><div class="section-head"><h2>The period: only one Meta campaign is running, and it is not one I manage</h2></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Meta spent &euro;231.66 in 1&ndash;6 December and the shop shows 2 advertising-tagged orders (&euro;417.62) and 1 more from a Facebook link (&euro;308.37).</strong> Meta itself credits 14 purchases worth &euro;4,988.94 on a click-based count, about 7 times what the shop can link to Meta on the wider reading.</li><li>All of the spend was Firewood | Sales, which Curtis runs. In the same days of November Meta spent &euro;193.88: &euro;110.04 on Firewood business-to-business (which I paused on 6 November), &euro;58.67 on SPE_ and &euro;25.17 on Sales_Catalogue. SPE_ ended on 30 November and Sales_Catalogue has been paused since 5 November.</li><li>Total website sales from all sources were &euro;94,318.48 on 282 orders, against &euro;101,747.60 on 260. Meta-linked orders were 0.8% of December&rsquo;s sales.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>Firewood | Sales: 1 to 6 December</h2><div class="section-note">Six days, the most recent days of the campaign</div></div>
+    <div class="table-wrap"><table><thead><tr><th>1 to 6 December: shop orders and Meta&rsquo;s click-based figures, side by side</th><th class="num">Orders or purchases</th><th class="num">Sales or value</th><th class="num">Per &euro;1 of spend</th><th class="num">Result after &euro;231.66 spend</th></tr></thead><tbody>
+      <tr><td>Shop orders tagged to the campaign: the minimum <span class="tag verified">VERIFIED</span></td><td class="num mono">2</td><td class="num mono">&euro;417.62</td><td class="num mono">&euro;1.80</td><td class="num mono">-&euro;211.84</td></tr>
+      <tr><td>Meta, clicks within 1 day <span class="tag platform">PLATFORM</span></td><td class="num mono">3</td><td class="num mono">&euro;787.15</td><td class="num mono">&euro;3.40</td><td class="num mono">&ndash;</td></tr>
+      <tr><td>Meta, clicks within 7 days <span class="tag platform">PLATFORM</span></td><td class="num mono">14</td><td class="num mono">&euro;4,988.94</td><td class="num mono">&euro;21.54</td><td class="num mono">&ndash;</td></tr>
+    </tbody></table></div>
+    <div class="analysis-note"><span class="al">Break-even</span><span>At the 25% firewood margin, spend needs about 4 times its value back in firewood sales to break even (&euro;926.64 on &euro;231.66). The shop minimum and Meta&rsquo;s 1 day figure are below that and Meta&rsquo;s 7 day figure is above it, so the real result sits between them.</span></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>The campaign spent &euro;231.66. At the firewood margin of 25% it needs about &euro;926.64 of sales to break even.</strong> The shop minimum (&euro;417.62) and Meta&rsquo;s 1 day click figure (&euro;787.15) are both below that, and Meta&rsquo;s 7 day click figure (&euro;4,988.94) is above it. The real result sits between them, so I show all three and do not pick one.</li><li>The campaign has two ad sets at &euro;20 a day each and reached 1,139 link clicks (about &euro;0.20 a click), 382 landing page views, 43 add-to-carts and 48 started checkouts in the six days.</li><li>Neither of the two tagged orders is a firewood product, so the shop shows no tagged firewood sale from this campaign in these days. Firewood orders from all sources were 62 (&euro;13,624.47) against 47 (&euro;10,700.88) in the November days.</li><li>I am not suggesting changes to this campaign, because it is not mine; these are the facts side by side.</li></ul></span></div>
+    <div class="sub-head" style="margin-top:18px;">Firewood orders per day in the shop, all sources, next to heating oil and coal</div>
+    <div class="table-wrap"><table><thead><tr><th>Period</th><th>Meta firewood activity</th><th class="num">Firewood a day</th><th class="num">Heating oil a day</th><th class="num">Coal a day</th><th class="num">Firewood orders per heating oil order</th></tr></thead><tbody>
+      <tr><td>1 &ndash; 20 Oct</td><td>None</td><td class="num mono">6.3</td><td class="num mono">21.0</td><td class="num mono">2.2</td><td class="num mono">0.30</td></tr>
+      <tr><td>21 Oct &ndash; 6 Nov</td><td>Firewood business-to-business, SPE_</td><td class="num mono">8.0</td><td class="num mono">24.2</td><td class="num mono">2.6</td><td class="num mono">0.33</td></tr>
+      <tr><td>7 &ndash; 10 Nov</td><td>SPE_</td><td class="num mono">9.5</td><td class="num mono">22.0</td><td class="num mono">3.8</td><td class="num mono">0.43</td></tr>
+      <tr><td>11 &ndash; 30 Nov</td><td>Firewood | Sales, SPE_</td><td class="num mono">14.1</td><td class="num mono">30.1</td><td class="num mono">3.3</td><td class="num mono">0.47</td></tr>
+      <tr class="total-row"><td>1 &ndash; 6 Dec</td><td>Firewood | Sales</td><td class="num mono">10.3</td><td class="num mono">27.8</td><td class="num mono">2.8</td><td class="num mono">0.37</td></tr>
+    </tbody></table></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Firewood orders per heating oil order were 0.37 in 1&ndash;6 December, against 0.47 for 11&ndash;30 November.</strong> Firewood ran at 10.3 orders a day, heating oil at 27.8 and coal at 2.8, which is lower than 11&ndash;30 November for all three (14.1, 30.1 and 3.3). Firewood eased by 27%, heating oil by 8% and coal by 15%, while Firewood | Sales kept running at the same budget. Six days is too short, and weather and other channels move too, so the shop figures cannot say what Meta contributed either way.</li><li>For the same six days of November (before Firewood | Sales started) the shop counted 7.8 firewood orders a day, 25.7 heating oil and 3.0 coal, a ratio of 0.31.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>Account activity this period</h2><div class="section-note">From the account&rsquo;s campaign records, so every number below is easy to place</div></div>
+    <ul class="plain-list" style="margin-top:12px;">
+      <li><span class="dchip">Nov 30</span><span><b>SPE_</b> reached its end date. Its two ad sets still read &ldquo;active&rdquo; in the account, but they spent nothing in 1&ndash;6 December.</span></li>
+      <li><span class="dchip">Ongoing</span><span><b>Firewood | Sales</b> is the only campaign spending: two ad sets at &euro;20 a day each, targeting all of Ireland. It is run by Curtis at Glint and Glow.</span></li>
+      <li><span class="dchip">Paused</span><span><b>Firewood business-to-business</b> (paused by me on 6 November) and <b>Sales_Catalogue</b> (paused by Curtis on 5 November) are both off. I made no changes to the Meta account in these days.</span></li>
+    </ul>
+    <div class="analysis-note"><span class="al">Budget</span><span>Meta is set to &euro;40 a day in total (Firewood | Sales). With Google&rsquo;s enabled daily budgets of &euro;355 (Brand Search &euro;165, Home Heating Oil Search &euro;100, Shopping &ndash; Firewood &euro;60, Shopping &ndash; Heating Oil &euro;15, Gas Bottle &euro;10, Shopping &ndash; Hardware &euro;5), the combined daily budget is about &euro;395, under the &euro;425 limit.</span></div>
+  </section>
+  <section><div class="section-head"><h2>Ad spend, answered directly</h2></div>
+    <div class="analysis-note"><span class="al">Read</span><span><strong>&euro;231.66 of Meta spend in Dec 1&ndash;6, against &euro;193.88 in the same days of November.</strong> Combined with Google (&euro;1,600.72, about &euro;266.79 a day), total paid spend was about &euro;305.40 a day, against about &euro;372.00 a day in the November days and the approved &euro;425 a day.</span></div>
+  </section>
+  <section><div class="section-head"><h2>Campaign performance: this period vs. the same days last month</h2><div class="section-note">Spend and claimed purchases are Meta&rsquo;s own reported figures for each window</div></div>
+    <div class="table-wrap"><table><thead><tr><th rowspan="2">Campaign</th><th colspan="3" class="chgroup2">Dec 1 &ndash; 6</th><th colspan="3" class="chgroup2 prev">Nov 1 &ndash; 6</th></tr>
+    <tr><th class="num">Spend</th><th class="num">Claimed purchases</th><th class="num">Claimed value</th><th class="num">Spend</th><th class="num">Claimed purchases</th><th class="num">Claimed value</th></tr></thead><tbody>
+<tr><td>Firewood | Sales <span class="chip watch">run by Curtis, not set up by me; counts clicks only</span></td><td class="num mono">&euro;231.66</td><td class="num mono">14</td><td class="num mono">&euro;4,988.94</td><td class="num mono prevcol">&euro;0.00</td><td class="num mono prevbg">0</td><td class="num mono prevbg">&euro;0.00</td></tr>
+<tr><td>Firewood business-to-business <span class="chip watch">paused Nov 6</span></td><td class="num mono">&euro;0.00</td><td class="num mono">0</td><td class="num mono">&euro;0.00</td><td class="num mono prevcol">&euro;110.04</td><td class="num mono prevbg">41</td><td class="num mono prevbg">&euro;15,214.04</td></tr>
+<tr><td>SPE_ <span class="chip watch">not set up by me, ended Nov 30</span></td><td class="num mono">&euro;0.00</td><td class="num mono">0</td><td class="num mono">&euro;0.00</td><td class="num mono prevcol">&euro;58.67</td><td class="num mono prevbg">0</td><td class="num mono prevbg">&euro;0.00</td></tr>
+<tr><td>Sales_Catalogue <span class="chip watch">paused Nov 5 by Curtis</span></td><td class="num mono">&euro;0.00</td><td class="num mono">0</td><td class="num mono">&euro;0.00</td><td class="num mono prevcol">&euro;25.17</td><td class="num mono prevbg">25</td><td class="num mono prevbg">&euro;12,831.03</td></tr>
+<tr class="total-row"><td>Total</td><td class="num mono">&euro;231.66</td><td class="num mono">14</td><td class="num mono">&euro;4,988.94</td><td class="num mono prevcol">&euro;193.88</td><td class="num mono prevbg">66</td><td class="num mono prevbg">&euro;28,045.07</td></tr>
+</tbody></table></div>
+    <div class="analysis-note"><span class="al">Reading each campaign</span><span><strong>Firewood | Sales</strong> counts only people who clicked an ad and bought within 7 days. The other campaigns&rsquo; claims also include people who saw an ad without clicking, so the November figures are not like for like: for example, Firewood business-to-business claimed 41 purchases with view credit, but only 3 on a click within 7 days, and Sales_Catalogue 25 against 8.</span></div>
+  </section>
+  <section><div class="section-head"><h2>Signal gap: real orders vs. Meta-reported</h2><div class="section-note">Net Sales (excluding VAT and shipping), WooCommerce orders carrying a Meta advertising tag or arriving from a Facebook link, vs. Meta&rsquo;s own claimed purchase value</div></div>
+    <div class="gap-panel"><div class="gap-group">
+<div class="gap-row"><div class="rlabel">Dec 1&ndash;6 verified</div><div class="track"><div class="fill verified" style="width:2.6%"></div></div><div class="rval num">&euro;725.99</div></div>
+<div class="gap-row"><div class="rlabel">Dec 1&ndash;6 Meta-claimed</div><div class="track"><div class="fill platform" style="width:17.8%"></div></div><div class="rval num">&euro;4,988.94</div><div class="rmult">6.9&times;</div></div>
+<div class="gap-row"><div class="rlabel">Nov 1&ndash;6 verified</div><div class="track"><div class="fill verified" style="width:0%"></div></div><div class="rval num">&euro;0.00</div></div>
+<div class="gap-row"><div class="rlabel">Nov 1&ndash;6 Meta-claimed</div><div class="track"><div class="fill platform" style="width:100.0%"></div></div><div class="rval num">&euro;28,045.07</div></div>
+    </div>
+    <div class="legend-mini"><span><span class="sw" style="background:var(--good)"></span>WooCommerce-verified (real)</span><span><span class="sw" style="background:var(--warn)"></span>Meta-claimed purchase value</span></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Meta claims 6.9 times the value the shop can link to it in December, and the shop linked nothing at all in the November days against &euro;28,045.07 claimed.</strong> The gap is partly visitors who decline marketing cookies and so cannot be tracked, partly people who clicked an ad and bought later through Google or directly, and, for the November campaigns, partly Meta counting views that never led to a click.</li><li>The shop is the real result, which is why every figure here is shown beside the shop figure.</li></ul></span></div>
+  </div></section>
+  <section><div class="section-head"><h2>Real net profit: spend against gross profit</h2><div class="section-note">Verified gross profit at your margins, minus Meta spend</div></div>
+    <div class="divbar-panel">
+<div class="divbar-row"><div class="divbar-label">Dec 1 &ndash; 6 (all 3 counted orders)</div><div><div class="divbar-track"><div class="divbar-zero"></div><div class="divbar-fill neg" style="width:68%"></div></div></div><div class="divbar-val neg num">-&euro;181.00</div></div>
+<div class="divbar-row"><div class="divbar-label">Dec 1 &ndash; 6 (advertising-tagged orders only: 2)</div><div><div class="divbar-track"><div class="divbar-zero"></div><div class="divbar-fill neg" style="width:80%"></div></div></div><div class="divbar-val neg num">-&euro;211.84</div></div>
+<div class="divbar-row"><div class="divbar-label">Nov 1 &ndash; 6 (no counted orders)</div><div><div class="divbar-track"><div class="divbar-zero"></div><div class="divbar-fill neg" style="width:73%"></div></div></div><div class="divbar-val neg num">-&euro;193.88</div></div>
+    </div>
+    <div class="section-note" style="margin-top:8px;">One of December&rsquo;s counted orders (&euro;219.38) is a product with no supplied margin, so it adds revenue but no profit to these figures.</div>
+  </section>
+  <section><div class="section-head"><h2>Period comparison</h2><div class="section-note">Each figure tagged by trust level individually</div></div>
+    <div class="table-wrap"><table><thead><tr><th>Metric</th><th class="num">Dec 1 &ndash; 6</th><th class="num">Nov 1 &ndash; 6</th><th class="num">Change</th></tr></thead><tbody>
+      <tr><td>Meta spend</td><td class="num mono">&euro;231.66<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;193.88<span class="tag platform">PLATFORM</span></td><td class="num mono">+19.5%</td></tr>
+      <tr><td>Link clicks</td><td class="num mono">1,139<span class="tag platform">PLATFORM</span></td><td class="num mono">495<span class="tag platform">PLATFORM</span></td><td class="num mono">+130.1%</td></tr>
+      <tr><td>Purchases claimed</td><td class="num mono">14<span class="tag platform">PLATFORM</span></td><td class="num mono">66<span class="tag platform">PLATFORM</span></td><td class="num mono">-78.8%</td></tr>
+      <tr><td>Value claimed</td><td class="num mono">&euro;4,988.94<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;28,045.07<span class="tag platform">PLATFORM</span></td><td class="num mono">-82.2%</td></tr>
+      <tr><td>Verified orders (tagged to all counted)</td><td class="num mono">2 to 3<span class="tag verified">VERIFIED</span></td><td class="num mono">0<span class="tag verified">VERIFIED</span></td><td class="num mono">&ndash;</td></tr>
+      <tr><td>Verified revenue (tagged to all counted)</td><td class="num mono">&euro;417.62 to &euro;725.99<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;0.00<span class="tag verified">VERIFIED</span></td><td class="num mono">&ndash;</td></tr>
+      <tr><td>Real net after spend</td><td class="num mono">-&euro;211.84 to -&euro;181.00<span class="tag verified">VERIFIED</span></td><td class="num mono">-&euro;193.88<span class="tag verified">VERIFIED</span></td><td class="num mono">&ndash;</td></tr>
+      <tr><td>Total website sales (all channels)</td><td class="num mono">&euro;94,318.48<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;101,747.60<span class="tag verified">VERIFIED</span></td><td class="num mono">-7.3%</td></tr>
+    </tbody></table></div>
+    <div class="section-note" style="margin-top:8px;">The November link clicks are the sum of Firewood business-to-business (319), SPE_ (57) and Sales_Catalogue (119).</div>
+  </section>
+  <section><div class="section-head"><h2>Same period last year</h2><div class="section-note">Website sales, spend and Meta-linked orders for the same six days of 2025</div></div>
+    <div class="sub-head">Same period last year: Dec 1 &ndash; 6, 2025</div>
+    <div class="table-wrap"><table><thead><tr><th>Metric</th><th class="num">Dec 1 &ndash; 6, 2026</th><th class="num">Dec 1 &ndash; 6, 2025</th><th class="num">Change</th></tr></thead><tbody>
+<tr><td>Total website orders, all sources</td><td class="num mono">282<span class="tag verified">VERIFIED</span></td><td class="num mono">278<span class="tag verified">VERIFIED</span></td><td class="num mono">+1.4%</td></tr>
+<tr><td>Total website revenue (Net Sales), all sources</td><td class="num mono">&euro;94,318.48<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;76,288.33<span class="tag verified">VERIFIED</span></td><td class="num mono">+23.6%</td></tr>
+<tr><td>Heating oil, all sources</td><td class="num mono">&euro;72,274.21 (167 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;57,741.85 (191 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+25.2%</td></tr>
+<tr><td>Firewood, all sources</td><td class="num mono">&euro;13,624.47 (62 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;10,212.53 (47 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+33.4%</td></tr>
+<tr><td>Solid fuel (coal), all sources</td><td class="num mono">&euro;2,018.10 (17 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;1,858.71 (11 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+8.6%</td></tr>
+<tr><td>Gas (cylinders), all sources</td><td class="num mono">&euro;3,426.40 (21 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;2,337.20 (9 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+46.6%</td></tr>
+<tr><td>Total website gross profit at your margins, all sources</td><td class="num mono">&euro;12,010.02<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;9,723.73<span class="tag verified">VERIFIED</span></td><td class="num mono">+23.5%</td></tr>
+<tr><td>Meta ad spend</td><td class="num mono">&euro;231.66<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;23.66<span class="tag platform">PLATFORM</span></td><td class="num mono">+879.1%</td></tr>
+<tr><td>Purchases claimed by Meta</td><td class="num mono">14<span class="tag platform">PLATFORM</span></td><td class="num mono">0<span class="tag platform">PLATFORM</span></td><td class="num mono">n/a</td></tr>
+<tr><td>Purchase value claimed by Meta</td><td class="num mono">&euro;4,988.94<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;0.00<span class="tag platform">PLATFORM</span></td><td class="num mono">n/a</td></tr>
+<tr><td>Meta-linked orders (campaign tag or Facebook link)</td><td class="num mono">3 (&euro;725.99)<span class="tag verified">VERIFIED</span></td><td class="num mono">1 (&euro;396.48)<span class="tag verified">VERIFIED</span></td><td class="num mono">n/a</td></tr>
+<tr class="total-row"><td>Real gross profit on Meta-linked orders, less Meta spend (higher reading)</td><td class="num mono">-&euro;181.00<span class="tag verified">VERIFIED</span></td><td class="num mono">+&euro;15.99<span class="tag verified">VERIFIED</span></td><td class="num mono">n/a</td></tr>
+    </tbody></table></div>
+<div class="section-note" style="margin-top:8px;">The same six days of 2025, from fresh WooCommerce exports downloaded December 7. Revenue is Net Sales (excluding VAT and shipping); every order was categorised once with the same rules as 2026. Campaign and channel tags are not compared across years: the site&rsquo;s tracking changed during 2026 (122 of 278 orders, 44%, were tagged Direct in December 2025 against 44 of 282, 16%, in December 2026). Heating oil prices differ year on year, so a revenue change mixes price and order size; the average heating oil order was &euro;432.78 against &euro;302.31. Six days is a small sample.</div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Meta was a very small channel last December: &euro;23.66 on one video views campaign, no purchases claimed, and 1 orders from Facebook links (&euro;396.48).</strong> This December it spent &euro;231.66, claimed 14 purchases on a click basis, and 3 orders (&euro;725.99) were Meta-linked on the same rule.</li><li>Total website sales are +23.6% on last year (&euro;76,288.33 to &euro;94,318.48), and Meta-linked orders were 0.8% of this December&rsquo;s sales and 0.5% of last December&rsquo;s.</li><li>Meta&rsquo;s own claims are not compared across years because they come from different campaign types and attribution settings.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>Going into next period</h2><div class="section-note">What to do next, what&rsquo;s being watched, and what&rsquo;s still open</div></div>
+    <div class="sub-head">Recommendations</div>
+    <div class="reco-list">
+      <div class="reco"><div class="rtitle">Keep Firewood business-to-business paused unless you want it back</div><div class="rbody">The October push returned 4.06 times its spend on tagged orders against about 4 needed, and nothing in the shop has carried its tag since. If you want to test it again, I would restart it on its own at a small budget and judge it on tagged shop orders only.</div></div>
+      <div class="reco"><div class="rtitle">Keep Sales_Catalogue paused until the catalogue is cleaned and the product selection is agreed</div><div class="rbody">The catalogue it uses holds discontinued products, so the ad can show a missing picture or a wrong price. I have asked Curtis to tell me the restart date and the product selection first, so I can check prices, images and links against the website before any restart.</div></div>
+      <div class="reco"><div class="rtitle">Judge any Meta campaign on shop orders only</div><div class="rbody">Meta claimed &euro;4,988.94 for these six days against &euro;417.62 to &euro;725.99 of linked orders. Any restart should be one campaign at a time, with its links tagged to the campaign name, and judged on WooCommerce orders.</div></div>
+    </div>
+    <div class="sub-head">Monitoring &amp; scheduled checks</div>
+    <ul class="plain-list">
+      <li><span class="dchip">Ongoing</span><span><b>Firewood | Sales:</b> spend and any orders that can be tied to it, shown side by side with Meta&rsquo;s own figures in every report.</span></li>
+      <li><span class="dchip">Early January</span><span><b>December monthly report</b> for Meta Ads.</span></li>
+    </ul>
+    <div class="sub-head">Open items</div>
+    <ul class="plain-list">
+      <li><span class="dchip">Open</span><span>Who runs <b>SPE_</b> and <b>Sales_Catalogue</b>: Curtis has confirmed Glint and Glow runs Firewood | Sales. I have asked whether they also run these two so I can label them the same way.</span></li>
+      <li><span class="dchip">Open</span><span>The restart date and product selection for the catalogue ads, from Curtis.</span></li>
+      <li><span class="dchip">Open</span><span>Please tell me before any change to the website&rsquo;s product feed or product sync, because Google Shopping reads the same site.</span></li>
+      <li><span class="dchip">Open</span><span>The Firewood | Sales ads list the 2.3m crate for all of Ireland, while the delivery rate card covers it for the five core counties only. This is worth confirming with the site team.</span></li>
+    </ul>
+  </section>
+  <div class="footer"><h3>Methodology &amp; caveats</h3><ul>
+    <li><strong>How the method works:</strong> see the <a href="reporting-methodology.html">reporting methodology</a> page.</li>
+    <li><strong>Real orders basis:</strong> WooCommerce &ldquo;Net Sales&rdquo; column (excluding VAT and shipping), completed and processing orders only, for Dec 1&ndash;6 (export downloaded December 7) and Nov 1&ndash;6 (taken from the Oct 1&ndash;Nov 30 export). December was checked against WooCommerce&rsquo;s own Products report: it shows &euro;93,269.18 and the orders file &euro;94,318.48, 1.13% higher.</li>
+    <li><strong>Meta attribution rule:</strong> an order counts as Meta-driven if its attribution carries a campaign tag, a Paid+Social, Instagram or Facebook source tag, or a Facebook referral. The campaign tags checked include Firewood | Sales (and its sitelink variant), SPE_, Sales_Catalogue and the Firewood business-to-business campaign. The advertising-tagged reading counts only orders with a tag. Plain Facebook referrals may be unpaid posts, so the higher reading is a ceiling where referrals were not ads, and the lower reading is a floor in the ad-tagged sense.</li>
+    <li><strong>Gross profit:</strong> category margins supplied by you (heating oil 10%, firewood 25%). One order with no supplied margin adds revenue only. Break-even for firewood at 25% means sales of four times the spend.</li>
+    <li><strong>Consent and tracking limit:</strong> visitors who decline marketing cookies cannot be tracked for ad attribution by any method, so the gap between Meta&rsquo;s claim and your orders is partly that and partly Meta counting views that never led to a click. This is a permanent limit, not something still being fixed.</li>
+    <li><strong>Live platform data:</strong> pulled from Meta for both windows on December 7, 2026; Google&rsquo;s enabled budgets were read on December 7. Firewood | Sales counts click-based purchases only; the November campaigns use each campaign&rsquo;s own setting, which includes one-day view credit.</li>
+    <li><strong>Same period last year:</strong> Dec 1&ndash;6, 2025 from <span class="mono">wc-orders-report-export-17965956640798-2025-12-01-to-2025-12-06.csv</span>, dates checked in code 2025-12-01 to 2025-12-06, 281 rows, 278 valid orders (&euro;76,288.33), 3 refunded or cancelled rows excluded. WooCommerce&rsquo;s own Products report for the same dates shows &euro;77,242.48 and the orders file &euro;76,288.33, 1.24% lower; items sold are 358 in the Products report against 351 in the orders file. 177 of the 278 orders (64%) have a blank Product(s) field in 2025 and are treated as heating oil on the same method as 2026; this was not checked order by order. Platform spend for 2025 was pulled from Google Ads and Meta on December 7, 2026.</li>
+    <li><strong>Small sample:</strong> six days of spend, so single orders move the figures.</li>
+  </ul><div class="foot-meta">Kenny Fuels Meta Ads &middot; Prepared by Josette</div></div>
+</div></body></html>
