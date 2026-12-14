@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenny Fuels Google Ads: Dec 1 to 13, 2026</title>
+<style>
+  :root {
+    --paper: #eeeae0;
+    --surface: #fbf9f4;
+    --surface-2: #f4f0e6;
+    --ink: #26241e;
+    --ink-2: #5c574b;
+    --ink-3: #948d7c;
+    --line: #d9d2c2;
+    --line-strong: #c4bba5;
+    --accent: #0e6e63;
+    --accent-soft: #dcebe8;
+    --accent-ink: #0a4f47;
+    --good: #2f7a4f;
+    --good-soft: #dfeee2;
+    --warn: #a8791f;
+    --warn-soft: #f3e9d2;
+    --crit: #a83f3f;
+    --crit-soft: #f3dfdc;
+    --shadow: 0 1px 2px rgba(38,36,30,0.06), 0 6px 16px rgba(38,36,30,0.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #17181a;
+      --surface: #1e201f;
+      --surface-2: #232522;
+      --ink: #ece8de;
+      --ink-2: #b9b2a0;
+      --ink-3: #7d7868;
+      --line: #34362f;
+      --line-strong: #454739;
+      --accent: #4fc2b0;
+      --accent-soft: #1c3733;
+      --accent-ink: #8fe0d2;
+      --good: #6bc48a;
+      --good-soft: #1f3327;
+      --warn: #e3b156;
+      --warn-soft: #3a2f1a;
+      --crit: #e2726a;
+      --crit-soft: #3a2321;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 20px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #17181a; --surface: #1e201f; --surface-2: #232522;
+    --ink: #ece8de; --ink-2: #b9b2a0; --ink-3: #7d7868;
+    --line: #34362f; --line-strong: #454739;
+    --accent: #4fc2b0; --accent-soft: #1c3733; --accent-ink: #8fe0d2;
+    --good: #6bc48a; --good-soft: #1f3327;
+    --warn: #e3b156; --warn-soft: #3a2f1a;
+    --crit: #e2726a; --crit-soft: #3a2321;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 20px rgba(0,0,0,0.35);
+  }
+  :root[data-theme="light"] {
+    --paper: #eeeae0; --surface: #fbf9f4; --surface-2: #f4f0e6;
+    --ink: #26241e; --ink-2: #5c574b; --ink-3: #948d7c;
+    --line: #d9d2c2; --line-strong: #c4bba5;
+    --accent: #0e6e63; --accent-soft: #dcebe8; --accent-ink: #0a4f47;
+    --good: #2f7a4f; --good-soft: #dfeee2;
+    --warn: #a8791f; --warn-soft: #f3e9d2;
+    --crit: #a83f3f; --crit-soft: #f3dfdc;
+    --shadow: 0 1px 2px rgba(38,36,30,0.06), 0 6px 16px rgba(38,36,30,0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .mono, .num, td.num, .tag, .chip {
+    font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  h1, h2, h3 {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    font-weight: 600;
+    text-wrap: balance;
+    color: var(--ink);
+    margin: 0;
+  }
+  .page { max-width: 940px; margin: 0 auto; padding: 40px 24px 80px; }
+  .masthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 22px; border-bottom: 2px solid var(--ink); margin-bottom: 28px; }
+  .masthead-title h1 { font-size: 28px; letter-spacing: -0.01em; }
+  .masthead-title .sub { color: var(--ink-2); font-size: 14.5px; margin-top: 6px; }
+  .meta-row { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 10px; font-size: 12.5px; color: var(--ink-3); }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 34px; }
+  .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 16px 14px; box-shadow: var(--shadow); }
+  .kpi .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); margin-bottom: 8px; }
+  .kpi .value { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+  .kpi .value.good { color: var(--good); }
+  .kpi .value.crit { color: var(--crit); }
+  .kpi .sub { font-size: 12px; color: var(--ink-2); margin-top: 4px; }
+
+  section { margin-bottom: 38px; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--line-strong); padding-bottom: 8px; }
+  .section-head h2 { font-size: 18px; }
+  .section-note { font-size: 12.5px; color: var(--ink-3); }
+
+  .gap-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; box-shadow: var(--shadow); }
+  .gap-group { margin-bottom: 20px; }
+  .gap-group:last-child { margin-bottom: 0; }
+  .gap-row { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+  .gap-row .rlabel { flex: 0 0 132px; font-size: 12px; color: var(--ink-2); }
+  .gap-row .track { flex: 1; background: var(--surface-2); border-radius: 4px; height: 20px; position: relative; overflow: hidden; }
+  .gap-row .fill { height: 100%; border-radius: 4px; }
+  .gap-row .fill.verified { background: var(--good); }
+  .gap-row .fill.platform { background: var(--warn); }
+  .gap-row .rval { flex: 0 0 90px; text-align: right; font-size: 12.5px; }
+  .gap-row .rmult { flex: 0 0 56px; text-align: right; font-size: 12px; font-weight: 700; color: var(--crit); }
+  .legend-mini { display: flex; gap: 16px; font-size: 11.5px; color: var(--ink-2); margin-top: 4px; }
+  .legend-mini .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-3); font-weight: 600; padding: 10px 14px; border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+  thead tr:first-child th { border-bottom: none; }
+  th.chgroup2 { text-align: center; font-size: 11.5px; letter-spacing: 0.06em; border-left: 1px solid var(--line-strong); }
+  th.chgroup2.prev { color: var(--ink-3); background: var(--surface-2); }
+  td.prevcol { border-left: 1px solid var(--line-strong); background: var(--surface-2); }
+  td.prevbg { background: var(--surface-2); }
+  td { padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; }
+  tr.total-row td { font-weight: 700; border-top: 1.5px solid var(--ink); background: var(--surface-2); }
+  .chip { font-size: 10px; padding: 2px 7px; border-radius: 20px; letter-spacing: 0.03em; font-weight: 600; }
+  .chip.watch { background: var(--warn-soft); color: var(--warn); }
+  .chip.excl { background: var(--warn-soft); color: var(--warn); }
+  .chip.good { background: var(--good-soft); color: var(--good); }
+  tr.excluded td { color: var(--ink-3); }
+  tr.excluded td.catname { text-decoration: line-through; text-decoration-color: var(--ink-3); }
+
+  .divbar-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px; box-shadow: var(--shadow); }
+  .divbar-row { display: grid; grid-template-columns: 150px 1fr 100px; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .divbar-row:last-child { margin-bottom: 0; }
+  .divbar-label { font-size: 12.5px; color: var(--ink-2); }
+  .divbar-track { position: relative; height: 26px; background: var(--surface-2); border-radius: 4px; }
+  .divbar-zero { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--ink-3); left: 50%; }
+  .divbar-fill { position: absolute; top: 3px; bottom: 3px; border-radius: 3px; }
+  .divbar-fill.pos { background: var(--good); left: 50%; }
+  .divbar-fill.neg { background: var(--crit); right: 50%; }
+  .divbar-val { font-size: 13px; text-align: right; font-weight: 600; }
+  .divbar-val.pos { color: var(--good); }
+  .divbar-val.neg { color: var(--crit); }
+  .divbar-range { font-size: 10.5px; color: var(--ink-3); text-align: right; margin-top: 1px; }
+
+  .tag { font-size: 9.5px; padding: 1px 6px; border-radius: 3px; font-weight: 700; letter-spacing: 0.03em; margin-left: 7px; vertical-align: 1px; }
+  .tag.verified { background: var(--good-soft); color: var(--good); }
+  .tag.platform { background: var(--warn-soft); color: var(--warn); }
+  .tag.na { background: var(--surface-2); color: var(--ink-3); }
+
+  .reco-list { display: flex; flex-direction: column; gap: 10px; counter-reset: reco; margin-bottom: 20px; }
+  .reco { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 13px 16px; box-shadow: var(--shadow); counter-increment: reco; position: relative; padding-left: 46px; }
+  .reco::before { content: counter(reco); position: absolute; left: 14px; top: 13px; font-family: Georgia, serif; font-weight: 700; color: var(--accent); font-size: 16px; }
+  .reco .rtitle { font-weight: 600; font-size: 13.5px; margin-bottom: 3px; }
+  .reco .rbody { font-size: 12.8px; color: var(--ink-2); }
+
+  .analysis-note { display: flex; gap: 12px; background: var(--accent-soft); border-radius: 8px; padding: 12px 16px; margin-top: 10px; font-size: 13px; color: var(--ink-2); line-height: 1.5; }
+  .analysis-note .al { flex: 0 0 auto; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); padding-top: 2px; }
+  .analysis-note strong { color: var(--ink); }
+
+  .footer { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; font-size: 12px; color: var(--ink-2); }
+  .footer h3 { font-size: 13px; margin-bottom: 10px; color: var(--ink); }
+  .footer ul { margin: 0; padding-left: 18px; }
+  .footer li { margin-bottom: 7px; }
+  .footer .foot-meta { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 11px; color: var(--ink-3); }
+
+  .guide-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin-bottom: 30px; box-shadow: var(--shadow); }
+  .guide-panel .guide-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-3); margin-bottom: 10px; }
+  .guide-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; font-size: 12.8px; color: var(--ink-2); }
+  .guide-row:last-child { margin-bottom: 0; }
+  .guide-row .tag { margin-left: 0; flex: 0 0 auto; margin-top: 1px; }
+  .guide-row b { color: var(--ink); }
+
+  .sub-head { font-size: 13px; font-weight: 600; margin: 18px 0 8px; color: var(--ink); }
+  .sub-head:first-child { margin-top: 0; }
+  .plain-list { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+  .plain-list li { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px; }
+  .plain-list .dchip { flex: 0 0 auto; font-family: ui-monospace, monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; background: var(--surface-2); color: var(--ink-3); padding: 2px 7px; border-radius: 3px; }
+  .plain-list b { color: var(--ink); }
+
+  @media (max-width: 720px) {
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .kpi-strip .kpi:last-child { grid-column: span 2; }
+    .masthead { flex-direction: column; }
+    .divbar-row { grid-template-columns: 100px 1fr 80px; }
+  }
+</style>
+<style>.read-list{margin:0;padding-left:18px}.read-list li{margin:0 0 6px}.read-list li:last-child{margin-bottom:0}</style></head>
+<body>
+<div class="page">
+  <div class="masthead"><div class="masthead-title">
+    <h1>Kenny Fuels Google Ads</h1>
+    <div class="sub">Period report: real revenue and profit vs. what the platform reports</div>
+    <div class="meta-row"><span>Period: <strong style="color:var(--ink)">Dec 1 &ndash; 13, 2026</strong></span><span>vs. the same days last month: <strong style="color:var(--ink)">Nov 1 &ndash; 13, 2026</strong></span><span>Prepared Dec 14, 2026</span></div>
+  </div></div>
+  <div class="kpi-strip">
+    <div class="kpi"><div class="label">Spend (excluding Solar)</div><div class="value">&euro;3,978.43</div><div class="sub">vs &euro;4,433.78 in Nov 1&ndash;13</div></div>
+    <div class="kpi"><div class="label">Conversions <span class="tag platform" style="margin-left:4px;">GOOGLE</span></div><div class="value">518.1</div><div class="sub">vs 547.3 in Nov 1&ndash;13</div></div>
+    <div class="kpi"><div class="label">Return on ad spend <span class="tag platform" style="margin-left:4px;">GOOGLE</span></div><div class="value">51.77x</div><div class="sub">vs 44.33x in Nov 1&ndash;13</div></div>
+    <div class="kpi"><div class="label">Real net profit <span class="tag verified" style="margin-left:4px;">VERIFIED</span></div><div class="value good">+&euro;12,126.60</div><div class="sub">vs +&euro;9,358.86 in Nov 1&ndash;13</div></div>
+    <div class="kpi"><div class="label">Real revenue <span class="tag verified" style="margin-left:4px;">VERIFIED</span></div><div class="value good">&euro;125,260.67</div><div class="sub">Google-driven orders, vs &euro;107,359.51</div></div>
+  </div>
+  <div class="guide-panel"><div class="guide-title">How to read the tags in this report</div>
+    <div class="guide-row"><span class="tag verified">VERIFIED</span><span>Comes from your actual WooCommerce orders. This is what genuinely shipped and got paid for.</span></div>
+    <div class="guide-row"><span class="tag platform">PLATFORM</span><span>Self-reported by Google Ads' own dashboard. Ad spend is always platform-reported; conversion <b>value</b> from the same source is Google's own claim, which this report checks against real orders.</span></div>
+    <div class="guide-row"><span class="tag na">N/A</span><span>Not a fair comparison: Kenergy Solar's value is a manual estimate, not an observed transaction, so it is always shown separately.</span></div>
+  </div>
+  <section><div class="section-head"><h2>The headline</h2></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Real profit after ad spend rose to +&euro;12,126.60 for 1&ndash;13 December, up 29.6% on +&euro;9,358.86 for the same 13 days of November, on real Google-driven revenue up 16.7% (&euro;107,359.51 to &euro;125,260.67) while ad spend fell 10.3% (&euro;4,433.78 to &euro;3,978.43).</strong> Gross profit rose 16.8% (&euro;13,792.64 to &euro;16,105.03).</li><li>Each Google-driven order cost &euro;11.21 in ad spend, against &euro;16.12, a fall of 30.5%. There were 355 verified Google-driven orders against 275.</li><li>Heating oil was 78% of Google&rsquo;s real revenue, with 226 orders (17.4 a day) against 171 (13.2 a day). Firewood revenue was &euro;15,677.35 against &euro;12,465.35 (+25.8%) at its 25% margin. Coal orders were 22 against 19 and gas orders 20 against 19. The named deal bundles are counted on their own at a 20% margin: 15 orders worth &euro;3,511.12 against 11 worth &euro;2,449.28.</li><li>Caution on the Google-tagged figure: 46 of these orders (&euro;16,208.65) came from your free Google Business Profile listing, not from ads, so read the figures as a ceiling for ad-driven sales. With them removed, the real net result is still +&euro;10,137.81, against +&euro;7,672.35.</li><li>Thirteen days is still a short window and the cold weather lifted orders everywhere: shop orders from all sources were 745 against 597 (+24.8%) and their value was +13.5% (&euro;218,924.64 to &euro;248,418.21). Thursday 10 December alone brought 136 orders from all sources, against 48 the day before and 83 the day after, including 20 from the Mailchimp email that day, so I do not credit all of it to the ads. Treat this as direction, not a trend.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>Ad spend, answered directly</h2></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>&euro;3,978.43 (excluding Solar) over the 13 days, about &euro;306.03 a day, against &euro;4,433.78 (about &euro;341.06 a day).</strong> With Meta&rsquo;s &euro;467.92 on top, total paid spend was about &euro;342.03 a day against about &euro;370.67 a day in the November days (including Solar&rsquo;s &euro;50.60 and Meta&rsquo;s &euro;334.34), and the &euro;425 a day you approved.</li><li>Brand Search spent &euro;1,939.19 for 395.2 conversions against &euro;1,824.16 for 393.9. It ran 11 days in each window (Monday to Saturday; it is off on Sundays). Over 1&ndash;13 December it lost under 1% of its possible searches to budget and none to ad rank, against none to budget and under 0.1% to ad rank in the November days. Its cost per click was about &euro;0.60 against &euro;0.68.</li><li>Spend is lower mainly in Home Heating Oil Search (&euro;284.71 less) and Shopping &ndash; Firewood (&euro;197.75 less), plus the two campaigns I paused (Shopping &ndash; Solid Fuel on 30 November and Search Firewood on 6 November), which spent &euro;156.19 in the November days. Brand Search spent &euro;115.04 more, after its budget rose to &euro;165 a day on 3 December, and Gas Bottle, Shopping &ndash; Heating Oil and Shopping &ndash; Hardware were small.</li><li>Home Heating Oil Search spent &euro;1,204.25 against &euro;1,488.96. Since I ended its hours at 7 pm on 4 December, weekday spend has stayed at about &euro;112 to &euro;120 a day (&euro;164 on Monday 7 December) and Saturday spend has been about &euro;65 (on 5 and 12 December), so the same budget is now spent before 7 pm. On weekdays it still loses about 20% to 60% of its possible searches to budget.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>Campaign performance: this period vs. the same days last month</h2><div class="section-note">Spend, conversions and return on ad spend are Google's own reported figures for each window</div></div>
+    <div class="table-wrap"><table><thead><tr><th rowspan="2">Campaign</th><th colspan="3" class="chgroup2">Dec 1 &ndash; 13</th><th colspan="3" class="chgroup2 prev">Nov 1 &ndash; 13</th></tr>
+    <tr><th class="num">Spend</th><th class="num">Conv.</th><th class="num">Return</th><th class="num">Spend</th><th class="num">Conv.</th><th class="num">Return</th></tr></thead><tbody>
+<tr><td>Brand Search <span class="chip good">budget &euro;165 a day since Dec 3</span></td><td class="num mono">&euro;1,939.19</td><td class="num mono">395.2</td><td class="num mono">69.54x</td><td class="num mono prevcol">&euro;1,824.16</td><td class="num mono prevbg">393.9</td><td class="num mono prevbg">76.77x</td></tr>
+<tr><td>Home Heating Oil <span class="chip good">stops at 7 pm since Dec 4</span></td><td class="num mono">&euro;1,204.25</td><td class="num mono">102.3</td><td class="num mono">57.49x</td><td class="num mono prevcol">&euro;1,488.96</td><td class="num mono prevbg">103.7</td><td class="num mono prevbg">34.50x</td></tr>
+<tr><td>Shopping Firewood <span class="chip watch">&euro;60 a day since Dec 4, bid raised Dec 7 (crate test)</span></td><td class="num mono">&euro;551.96</td><td class="num mono">19.5</td><td class="num mono">3.28x</td><td class="num mono prevcol">&euro;749.71</td><td class="num mono prevbg">44.2</td><td class="num mono prevbg">6.42x</td></tr>
+<tr><td>Shopping Heating Oil <span class="chip watch">&euro;15 a day</span></td><td class="num mono">&euro;100.40</td><td class="num mono">1.0</td><td class="num mono">0.90x</td><td class="num mono prevcol">&euro;13.24</td><td class="num mono prevbg">1.0</td><td class="num mono prevbg">7.55x</td></tr>
+<tr><td>Gas Bottle</td><td class="num mono">&euro;119.78</td><td class="num mono">0.0</td><td class="num mono">0.03x</td><td class="num mono prevcol">&euro;134.13</td><td class="num mono prevbg">0.0</td><td class="num mono prevbg">0.00x</td></tr>
+<tr><td>Shopping Hardware <span class="chip watch">&euro;5 a day</span></td><td class="num mono">&euro;62.85</td><td class="num mono">0.0</td><td class="num mono">0.06x</td><td class="num mono prevcol">&euro;67.39</td><td class="num mono prevbg">4.5</td><td class="num mono prevbg">3.35x</td></tr>
+<tr><td>Shopping Solid Fuel <span class="chip watch">paused Nov 30</span></td><td class="num mono">&euro;0.00</td><td class="num mono">0.0</td><td class="num mono">&ndash;</td><td class="num mono prevcol">&euro;136.21</td><td class="num mono prevbg">0.0</td><td class="num mono prevbg">0.00x</td></tr>
+<tr><td>Firewood (Search) <span class="chip watch">paused Nov 6</span></td><td class="num mono">&euro;0.00</td><td class="num mono">0.0</td><td class="num mono">&ndash;</td><td class="num mono prevcol">&euro;19.98</td><td class="num mono prevbg">0.0</td><td class="num mono prevbg">0.00x</td></tr>
+<tr class="total-row"><td>Total (excluding Solar)</td><td class="num mono">&euro;3,978.43</td><td class="num mono">518.1</td><td class="num mono">51.77x</td><td class="num mono prevcol">&euro;4,433.78</td><td class="num mono prevbg">547.3</td><td class="num mono prevbg">44.33x</td></tr>
+<tr class="excluded"><td class="catname">Kenergy Solar <span class="chip watch">paused Nov 10, your request</span></td><td class="num mono">&euro;0.00</td><td class="num mono">0.0</td><td class="num mono">&ndash;</td><td class="num mono prevcol">&euro;50.60</td><td class="num mono prevbg">3.0</td><td class="num mono prevbg">&ndash;</td></tr>
+</tbody></table></div>
+    <div class="section-note" style="margin-top:8px;">Solar's return is not shown: its value is a manual estimate per lead, excluded from every total above.</div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Brand Search and Home Heating Oil carry the account:</strong> together &euro;3,143.44 of spend and 497.6 of the 518.1 conversions.</li><li>Home Heating Oil Search&rsquo;s return was 57.5x against 34.5x, but that is Google counting more and larger purchases in these days, not a change I can tie to the orders: verified Google-tagged heating oil orders were 226 against 171. It lost 38% of its possible searches to budget and 31% to ad rank in December (38% and 22% in the November days).</li><li><strong>Shopping &ndash; Firewood</strong> spent &euro;551.96, about &euro;42.46 a day, against &euro;749.71 in the November days, with its budget at &euro;60 a day since 4 December. Daily spend was &euro;34 to &euro;38 on 4 to 6 December. After I raised the bid on 7 December it was &euro;69, &euro;56 and &euro;61 on 7 to 9 December, then &euro;37, &euro;34, &euro;19 and &euro;25 on 10 to 13 December. Averaged over the days, 7&ndash;13 December (&euro;43.40 a day) is close to 1&ndash;6 December (&euro;41.36 a day), so the extra budget and bid have not raised spend overall yet. Google counted 19.5 conversions for the campaign against 44.2 in the November days. The crate test read on 21 December will tell whether the higher bid paid.</li><li><strong>Shopping &ndash; Heating Oil</strong> (&euro;100.40, 49 clicks) counted one conversion, <strong>Gas Bottle</strong> (&euro;119.78, 121 clicks) counted none of its own, and <strong>Shopping &ndash; Hardware</strong> (&euro;62.85) counted almost none. These are small budgets and shop orders for gas and heating oil kept coming from other sources.</li></ul></span></div>
+  </section>
+<section><div class="section-head"><h2>Signal gap: real revenue vs. Google-reported</h2><div class="section-note">Net Sales (excluding VAT and shipping), WooCommerce-verified Google-driven orders, vs. Google's own reported conversion value (excluding Solar)</div></div>
+    <div class="gap-panel"><div class="gap-group">
+      <div class="gap-row"><div class="rlabel">Dec 1&ndash;13 verified</div><div class="track"><div class="fill verified" style="width:60.8%"></div></div><div class="rval num">&euro;125,260.67</div></div>
+      <div class="gap-row"><div class="rlabel">Dec 1&ndash;13 Google-reported</div><div class="track"><div class="fill platform" style="width:100.0%"></div></div><div class="rval num">&euro;205,976.12</div><div class="rmult">1.64&times;</div></div>
+      <div class="gap-row"><div class="rlabel">Nov 1&ndash;13 verified</div><div class="track"><div class="fill verified" style="width:52.1%"></div></div><div class="rval num">&euro;107,359.51</div></div>
+      <div class="gap-row"><div class="rlabel">Nov 1&ndash;13 Google-reported</div><div class="track"><div class="fill platform" style="width:95.4%"></div></div><div class="rval num">&euro;196,539.33</div><div class="rmult">1.83&times;</div></div>
+    </div>
+    <div class="legend-mini"><span><span class="sw" style="background:var(--good)"></span>WooCommerce-verified (real)</span><span><span class="sw" style="background:var(--warn)"></span>Google-reported conversion value</span></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Google&rsquo;s own number was 1.64 times the verified figure, against 1.83 times in the November days.</strong> It rose 4.8% (&euro;196,539.33 to &euro;205,976.12) while verified revenue rose 16.7%, mostly because Home Heating Oil Search&rsquo;s counted value rose 34.8% while Brand Search&rsquo;s fell 3.7%.</li><li>Google&rsquo;s figure includes phone calls valued at a flat rate that never appear as orders, so the ratio cannot be read as an error in either direction. The verified figure is the one I use for profit.</li><li>Google Analytics recorded 54% of this period&rsquo;s shop orders (49% in the November days), in line with recent weeks, so tracking is working as before.</li></ul></span></div>
+  </div></section>
+  <section><div class="section-head"><h2>Real revenue &amp; profit by category: this period vs. the same days last month</h2><div class="section-note">WooCommerce can't attribute orders to individual Google campaigns, only to product category. Google-tagged orders only.</div></div>
+    <div class="table-wrap"><table><thead><tr><th rowspan="2">Category</th><th rowspan="2" class="num">Margin</th><th colspan="2" class="chgroup2">Dec 1 &ndash; 13</th><th colspan="2" class="chgroup2 prev">Nov 1 &ndash; 13</th></tr>
+    <tr><th class="num">Orders</th><th class="num">Revenue</th><th class="num">Orders</th><th class="num">Revenue</th></tr></thead><tbody>
+<tr><td class="catname">Heating oil</td><td class="num mono">10%</td><td class="num mono">226</td><td class="num mono">&euro;97,293.18</td><td class="num mono prevcol">171</td><td class="num mono prevbg">&euro;81,888.36</td></tr>
+<tr><td class="catname">Firewood</td><td class="num mono">25%</td><td class="num mono">69</td><td class="num mono">&euro;15,677.35</td><td class="num mono prevcol">50</td><td class="num mono prevbg">&euro;12,465.35</td></tr>
+<tr><td class="catname">Solid fuel (coal)</td><td class="num mono">25%</td><td class="num mono">22</td><td class="num mono">&euro;2,974.85</td><td class="num mono prevcol">19</td><td class="num mono prevbg">&euro;3,019.54</td></tr>
+<tr><td class="catname">Gas (cylinders)</td><td class="num mono">20%</td><td class="num mono">20</td><td class="num mono">&euro;4,639.38</td><td class="num mono prevcol">19</td><td class="num mono prevbg">&euro;5,264.82</td></tr>
+<tr><td class="catname">Deal bundles (coal, firewood and kindling mixes)</td><td class="num mono">20%</td><td class="num mono">15</td><td class="num mono">&euro;3,511.12</td><td class="num mono prevcol">11</td><td class="num mono prevbg">&euro;2,449.28</td></tr>
+<tr><td class="catname">Products with no supplied margin (revenue only)</td><td class="num mono">-</td><td class="num mono">2</td><td class="num mono">&euro;614.37</td><td class="num mono prevcol">3</td><td class="num mono prevbg">&euro;1,007.12</td></tr>
+<tr class="total-row"><td>Total (valid, in-scope)</td><td></td><td class="num mono">355</td><td class="num mono">&euro;125,260.67</td><td class="num mono prevcol">275</td><td class="num mono prevbg">&euro;107,359.51</td></tr>
+</tbody></table></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li>Google-tagged heating oil orders were 17.4 a day against 13.2, and Google-tagged firewood orders 5.3 a day against 3.8.</li><li>Firewood sales across all sources were &euro;33,775.07 against &euro;31,590.48, so Google-tagged orders were 46% of them (about 39% in the November days). Cold weather and the Mailchimp emails also lift firewood, so I do not credit all of it to the ads.</li></ul></span></div>
+    <div class="sub-head">Which Google source the orders came from, according to Google Analytics</div>
+    <div class="table-wrap"><table><thead><tr><th>Where Analytics places the order</th><th class="num">Dec orders</th><th class="num">Dec revenue</th><th class="num prevcol">Nov orders</th><th class="num prevbg">Nov revenue</th></tr></thead><tbody>
+      <tr><td>Paid ad click</td><td class="num mono">143</td><td class="num mono">&euro;51,827.93</td><td class="num mono prevcol">90</td><td class="num mono prevbg">&euro;33,057.68</td></tr>
+      <tr><td>Free Google Business Profile listing</td><td class="num mono">46</td><td class="num mono">&euro;16,208.65</td><td class="num mono prevcol">38</td><td class="num mono prevbg">&euro;15,213.69</td></tr>
+      <tr><td>Another Google source</td><td class="num mono">18</td><td class="num mono">&euro;6,318.63</td><td class="num mono prevcol">12</td><td class="num mono prevbg">&euro;4,683.40</td></tr>
+      <tr><td>Not recorded by Analytics (visitor declined cookies)</td><td class="num mono">148</td><td class="num mono">&euro;50,905.45</td><td class="num mono prevcol">135</td><td class="num mono prevbg">&euro;54,404.74</td></tr>
+      <tr class="total-row"><td>Total Google-tagged, in scope</td><td class="num mono">355</td><td class="num mono">&euro;125,260.67</td><td class="num mono prevcol">275</td><td class="num mono prevbg">&euro;107,359.51</td></tr></tbody></table></div>
+    <div class="section-note" style="margin-top:8px;">Analytics recorded 399 of December&rsquo;s 745 website orders (54%) and 292 of the 597 in the November days (49%), so the split is a fair sample of how the orders divide. Real profit after ad spend with the listing orders removed: +&euro;10,137.81 in 1&ndash;13 December against +&euro;7,672.35 in 1&ndash;13 November.</div>
+    <div class="sub-head">New vs. returning customers</div>
+    <div class="table-wrap"><table><thead><tr><th>Period</th><th class="num">New</th><th class="num">Returning</th><th class="num">Total (Google-tagged)</th></tr></thead><tbody>
+      <tr><td>Dec 1 &ndash; 13</td><td class="num mono">88 (24.3%)</td><td class="num mono">274 (75.7%)</td><td class="num mono">362</td></tr>
+      <tr><td>Nov 1 &ndash; 13</td><td class="num mono">89 (31.1%)</td><td class="num mono">197 (68.9%)</td><td class="num mono">286</td></tr></tbody></table></div>
+    <div class="section-note" style="margin-top:8px;">Counts are of all orders tagged "Source: Google" (before the category filtering above), from WooCommerce's own Customer type field.</div>
+    <div class="sub-head">Same period last year: Dec 1 &ndash; 13, 2025</div>
+    <div class="table-wrap"><table><thead><tr><th>Metric</th><th class="num">Dec 1 &ndash; 13, 2026</th><th class="num">Dec 1 &ndash; 13, 2025</th><th class="num">Change</th></tr></thead><tbody>
+<tr><td>Total website orders, all sources</td><td class="num mono">745<span class="tag verified">VERIFIED</span></td><td class="num mono">636<span class="tag verified">VERIFIED</span></td><td class="num mono">+17.1%</td></tr>
+<tr><td>Total website revenue (Net Sales), all sources</td><td class="num mono">&euro;248,418.21<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;175,782.94<span class="tag verified">VERIFIED</span></td><td class="num mono">+41.3%</td></tr>
+<tr><td>Heating oil, all sources</td><td class="num mono">&euro;186,758.70 (435 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;132,131.84 (418 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+41.3%</td></tr>
+<tr><td>Firewood, all sources</td><td class="num mono">&euro;33,775.07 (152 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;22,185.59 (108 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+52.2%</td></tr>
+<tr><td>Solid fuel (coal), all sources</td><td class="num mono">&euro;6,301.25 (44 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;6,955.00 (37 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">-9.4%</td></tr>
+<tr><td>Deal bundles, all sources</td><td class="num mono">&euro;8,639.22 (40 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;4,717.16 (25 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+83.1%</td></tr>
+<tr><td>Gas (cylinders), all sources</td><td class="num mono">&euro;9,711.03 (52 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;4,908.44 (25 orders)<span class="tag verified">VERIFIED</span></td><td class="num mono">+97.8%</td></tr>
+<tr><td>Total website gross profit at your margins, all sources</td><td class="num mono">&euro;32,764.49<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;22,972.26<span class="tag verified">VERIFIED</span></td><td class="num mono">+42.6%</td></tr>
+<tr><td>Google Ads spend (account)</td><td class="num mono">&euro;3,978.43<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;1,589.54<span class="tag platform">PLATFORM</span></td><td class="num mono">+150.3%</td></tr>
+<tr><td>Google-reported conversion value</td><td class="num mono">see main comparison<span class="tag na">NOT COMPARABLE</span></td><td class="num mono">&euro;157,925.88 on 1,073 conversions<span class="tag na">NOT COMPARABLE</span></td><td class="num mono">n/a</td></tr>
+<tr><td>Revenue tagged Source: Google</td><td class="num mono">see main comparison<span class="tag na">NOT COMPARABLE</span></td><td class="num mono">not shown<span class="tag na">NOT COMPARABLE</span></td><td class="num mono">n/a</td></tr>
+<tr><td>Google Ads spend per website order (all sources)</td><td class="num mono">&euro;5.34<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;2.50<span class="tag platform">PLATFORM</span></td><td class="num mono">+113.7%</td></tr>
+<tr class="total-row"><td>Total website gross profit minus Google Ads spend (indicative)</td><td class="num mono">+&euro;28,786.06<span class="tag verified">VERIFIED</span></td><td class="num mono">+&euro;21,382.71<span class="tag verified">VERIFIED</span></td><td class="num mono">+34.6%</td></tr>
+    </tbody></table></div>
+<div class="section-note" style="margin-top:8px;">The same thirteen days of 2025, from fresh WooCommerce exports downloaded December 14. Revenue is Net Sales (excluding VAT and shipping); every order was categorised once with the same rules as 2026. Channel tags are not compared across years: Google tracking was fixed on 8 July 2026 (292 of 636 orders, 46%, were tagged Direct in December 2025 against 157 of 745, 21%, in December 2026). Heating oil prices differ year on year, so a revenue change mixes price and order size; the average heating oil order was &euro;429.33 against &euro;316.10. Thirteen days is still a short window.</div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Website sales are +41% on the same thirteen days last year (&euro;175,782.94 to &euro;248,418.21) on +17% orders.</strong> Heating oil revenue changed by +&euro;54,626.86 (+41.3%) and each order is worth &euro;429.33 against &euro;316.10. Firewood is +52.2%, solid fuel -9.4% and gas +97.8%.</li><li>Google Ads spend was &euro;3,978.43 against &euro;1,589.54 on three campaigns (Brand Search, Gas Bottle and Cylinders, and one Shopping campaign), now joined by Home Heating Oil Search and the firewood, heating oil and hardware Shopping campaigns. Per website order that is &euro;5.34 against &euro;2.50, and total website gross profit after Google Ads spend is +34.6%.</li><li>Google&rsquo;s own conversion figures are not compared: the 2025 account counted 1,073 conversions for &euro;157,925.88, a setup that was changed in 2026.</li></ul></span></div>
+    <div class="analysis-note"><span class="al">New vs. returning</span><span>Of all website orders, 195 (26.2%) came from new customers in December 2026 against 167 (26.3%) in December 2025.</span></div>
+  </section>
+  <section><div class="section-head"><h2>Heating oil orders per day: where the budget test left things</h2><div class="section-note">Google-tagged heating oil orders from WooCommerce, same rules as the rest of this report</div></div>
+    <div class="table-wrap"><table><thead><tr><th>Window</th><th class="num">Orders a day</th><th class="num">Home Heating Oil Search budget</th></tr></thead><tbody>
+      <tr><td>Oct 1 &ndash; 31</td><td class="num mono">11.16</td><td class="num mono">&euro;80, raised to &euro;100 by Oct 8</td></tr>
+      <tr><td>Nov 6 &ndash; 15</td><td class="num mono">11.60</td><td class="num mono">&euro;120</td></tr>
+      <tr><td>Nov 16 &ndash; 22</td><td class="num mono">9.29</td><td class="num mono">&euro;100 from Nov 16</td></tr>
+      <tr><td>Nov 23 &ndash; 30</td><td class="num mono">15.25</td><td class="num mono">&euro;100</td></tr>
+      <tr><td>Dec 1 &ndash; 4</td><td class="num mono">18.50</td><td class="num mono">&euro;100, ending at 9 pm</td></tr>
+      <tr class="total-row"><td>Dec 5 &ndash; 13</td><td class="num mono">16.89</td><td class="num mono">&euro;100, ending at 7 pm</td></tr>
+    </tbody></table></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>At the same &euro;100 a day, Google-tagged heating oil orders were 16.9 a day over 5&ndash;13 December, the days since the 7 pm finish, against 15.2 a day in 23&ndash;30 November and 18.5 a day over 1&ndash;4 December, before the change.</strong> The budget did not change between the windows.</li><li>Thursday 10 December had 35 Google-tagged heating oil orders on its own (it was also the day of the Mailchimp email and the busiest day of the period), so without it the 5&ndash;13 December rate is 14.6 a day. The reading is therefore between 14.6 and 16.9 a day against 15.2: no clear loss of orders from stopping at 7 pm and no clear gain.</li><li>Weather and the other channels move orders too, so I will keep reading it against real orders and the 23&ndash;30 November rate before changing anything else.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>What your website recorded: Google Analytics 4</h2><div class="section-note">Cross-check only: Analytics sees part of the traffic, so WooCommerce stays the source of truth for orders and revenue</div></div>
+    <div class="table-wrap"><table><thead><tr><th>Metric</th><th class="num">Dec 1 &ndash; 13</th><th class="num prevcol">Nov 1 &ndash; 13</th><th class="num">Change</th></tr></thead><tbody>
+      <tr><td>Sessions</td><td class="num mono">11,351</td><td class="num mono prevcol">11,865</td><td class="num mono">-4.3%</td></tr>
+      <tr><td>Users</td><td class="num mono">6,799</td><td class="num mono prevcol">8,768</td><td class="num mono">-22.5%</td></tr>
+      <tr><td>New users</td><td class="num mono">5,219</td><td class="num mono prevcol">7,330</td><td class="num mono">-28.8%</td></tr>
+      <tr><td>Purchases</td><td class="num mono">532</td><td class="num mono prevcol">391</td><td class="num mono">+36.1%</td></tr>
+      <tr><td>Purchase revenue</td><td class="num mono">&euro;154,742.36</td><td class="num mono prevcol">&euro;122,137.89</td><td class="num mono">+26.7%</td></tr>
+      <tr><td>Session conversion rate</td><td class="num mono">4.69%</td><td class="num mono prevcol">3.30%</td><td class="num mono">+1.39 points</td></tr></tbody></table></div>
+    <div class="table-wrap" style="margin-top:12px;"><table><thead><tr><th rowspan="2">Channel (Analytics)</th><th colspan="3" class="chgroup2">Dec 1 &ndash; 13</th><th colspan="3" class="chgroup2 prev">Nov 1 &ndash; 13</th></tr>
+    <tr><th class="num">Sessions</th><th class="num">Purchases</th><th class="num">Revenue</th><th class="num">Sessions</th><th class="num">Purchases</th><th class="num">Revenue</th></tr></thead><tbody>
+<tr><td class="catname">Paid Search</td><td class="num mono">2,980</td><td class="num mono">170</td><td class="num mono">&euro;63,686.42</td><td class="num mono prevcol">2,442</td><td class="num mono prevbg">104</td><td class="num mono prevbg">&euro;41,924.20</td></tr>
+<tr><td class="catname">Paid Shopping</td><td class="num mono">900</td><td class="num mono">9</td><td class="num mono">&euro;1,731.56</td><td class="num mono prevcol">1,429</td><td class="num mono prevbg">13</td><td class="num mono prevbg">&euro;1,387.77</td></tr>
+<tr><td class="catname">Organic Search</td><td class="num mono">3,371</td><td class="num mono">128</td><td class="num mono">&euro;42,083.62</td><td class="num mono prevcol">3,356</td><td class="num mono prevbg">130</td><td class="num mono prevbg">&euro;51,943.72</td></tr>
+<tr><td class="catname">Direct</td><td class="num mono">2,141</td><td class="num mono">84</td><td class="num mono">&euro;29,751.52</td><td class="num mono prevcol">3,273</td><td class="num mono prevbg">53</td><td class="num mono prevbg">&euro;18,728.78</td></tr>
+<tr><td class="catname">Referral</td><td class="num mono">451</td><td class="num mono">133</td><td class="num mono">&euro;15,314.62</td><td class="num mono prevcol">316</td><td class="num mono prevbg">79</td><td class="num mono prevbg">&euro;6,381.22</td></tr>
+</tbody></table></div>
+    <div class="analysis-note"><span class="al">Read</span><span><ul class="read-list"><li><strong>Sessions were 11,351 against 11,865 (-4.3%) while Analytics recorded 532 purchases against 391, up 36.1%.</strong> Paid Search carried the most revenue of the ad channels (170 purchases, &euro;63,686.42), and Paid Shopping produced 9 purchases from 900 sessions.</li><li>Direct sessions were 2,141 against 3,273. Part of that fall is the Cloudflare check Niall added on 7 December, which stopped many overseas visits that did not engage with the site; it also explains why users and new users are lower while purchases are higher.</li><li>Paid Search sessions rose to 2,980 from 2,442, and Paid Shopping sessions fell to 900 from 1,429, after the Solid Fuel Shopping pause on 30 November and lower Shopping &ndash; Firewood spend. Organic Search sessions were 3,371 against 3,356.</li><li>Analytics records only part of the orders, since visitors choose their cookie settings on the banner: it matched 399 of the 745 orders in WooCommerce (54%; the November days 49%), so use it for direction and not for totals.</li></ul></span></div>
+  </section>
+  <section><div class="section-head"><h2>What changed, and why</h2><div class="section-note">Changes made during the period</div></div>
+    <div class="reco-list">
+      <div class="reco"><div class="rtitle">December 3: Brand Search budget from &euro;150 to &euro;165 a day</div><div class="rbody">In the seven days before, it lost about 29% of its possible searches to budget with none lost to ad rank, and it earns much more than it costs. I raised it by &euro;15 a day. Over 1&ndash;13 December it lost under 1% of its possible searches to budget (about 5% on 9 December and 2% on 10 December, the days with the most orders) and none to ad rank, so the raise did what I wanted. Goal: more orders at a similar cost per order.</div></div>
+      <div class="reco"><div class="rtitle">December 4: Home Heating Oil Search stops at 7 pm instead of 9 pm, and four search phrases blocked</div><div class="rbody">Between 7 pm and 9 pm it spent about &euro;60 over 14 days and counted almost no conversions, while the hour before 7 pm worked well. I also blocked searches for Certa, Right Price Oil, Naas (outside our delivery area) and &ldquo;coming down&rdquo; (people checking whether prices are falling). They spent about &euro;95 over 30 days with no conversions. The budget stays at &euro;100 a day. Goal: spend on searches that turn into orders, without raising the budget.</div></div>
+      <div class="reco"><div class="rtitle">December 4 and 7: Shopping &ndash; Firewood budget from &euro;50 to &euro;60 a day, then the bid on kiln dried firewood from &euro;0.60 to &euro;0.75 (your birch and oak crate test)</div><div class="rbody">You asked on 3 December whether more spend on birch and oak crates would give more sales. The budget went to &euro;60 a day on Friday 4 December. By 7 December the campaign had spent only &euro;34 to &euro;37 a day, so the budget was not what limited it; about a quarter of the times the ads could show, they were held back by ad rank. So on 7 December I raised the bid on the kiln dried firewood group from &euro;0.60 to &euro;0.75, which puts more spend on the crates. The crates cannot be separated from the tonne bags in this campaign, so the tonne bags get the higher bid too; net bags and kindling are not changed. I will read it on Monday 21 December against real Google-tagged oak and birch crate orders (oak crates were about 1.0 a day and birch crates about 0.3 a day from 7 to 30 November) and the tonne bag orders, and tell you whether to keep it or put the bid back to &euro;0.60. Crates sell only about 9 times a week, so if the lift is small I will say it is too close to call.</div></div>
+      <div class="reco"><div class="rtitle">December 2, 3, 7 and 9: Merchant Center</div><div class="rbody">I restored the exclusion on a hydraulic oil and a tobacco-policy listing, excluded a folding knife and two Plusvital products that Google will not show, and cleaned the titles of two listings (wood pellets and a Castrol oil). Disapproved Shopping listings fell from 11 on 1 December to 3 on 4 December. On 7 December three new Milwaukee tools arrived without a delivery setting, so I labelled them by hand, and on 9 December I checked that all three are approved for Shopping ads.</div></div>
+    </div>
+  </section>
+  <section><div class="section-head"><h2>Real net profit: spend against gross profit</h2><div class="section-note">Verified gross profit minus Google-reported ad spend (excluding Solar)</div></div>
+    <div class="divbar-panel">
+      <div class="divbar-row"><div class="divbar-label">Dec 1 &ndash; 13</div><div><div class="divbar-track"><div class="divbar-zero"></div><div class="divbar-fill pos" style="width:46%"></div></div></div><div class="divbar-val pos num">+&euro;12,126.60</div></div>
+      <div class="divbar-row"><div class="divbar-label">Nov 1 &ndash; 13</div><div><div class="divbar-track"><div class="divbar-zero"></div><div class="divbar-fill pos" style="width:36%"></div></div></div><div class="divbar-val pos num">+&euro;9,358.86</div></div>
+    </div>
+  </section>
+  <section><div class="section-head"><h2>Period comparison</h2><div class="section-note">Each figure tagged by trust level individually</div></div>
+    <div class="table-wrap"><table><thead><tr><th>Metric</th><th class="num">Dec 1 &ndash; 13</th><th class="num">Nov 1 &ndash; 13</th><th class="num">Change</th></tr></thead><tbody>
+      <tr><td>Ad spend (excluding Solar)</td><td class="num mono">&euro;3,978.43<span class="tag platform">PLATFORM</span></td><td class="num mono">&euro;4,433.78<span class="tag platform">PLATFORM</span></td><td class="num mono">-10.3%</td></tr>
+      <tr><td>Platform-reported conversion value</td><td class="num mono">&euro;205,976.12<span class="tag na">N/A*</span></td><td class="num mono">&euro;196,539.33<span class="tag na">N/A*</span></td><td class="num mono">+4.8%</td></tr>
+      <tr><td>Real revenue (verified, Google-driven)</td><td class="num mono">&euro;125,260.67<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;107,359.51<span class="tag verified">VERIFIED</span></td><td class="num mono">+16.7%</td></tr>
+      <tr><td>Real gross profit (verified)</td><td class="num mono">&euro;16,105.03<span class="tag verified">VERIFIED</span></td><td class="num mono">&euro;13,792.64<span class="tag verified">VERIFIED</span></td><td class="num mono">+16.8%</td></tr>
+      <tr><td>Real net profit after ad spend</td><td class="num mono">+&euro;12,126.60<span class="tag verified">VERIFIED</span></td><td class="num mono">+&euro;9,358.86<span class="tag verified">VERIFIED</span></td><td class="num mono">+29.6%</td></tr>
+      <tr><td>Verified Google-driven orders</td><td class="num mono">355<span class="tag verified">VERIFIED</span></td><td class="num mono">275<span class="tag verified">VERIFIED</span></td><td class="num mono">+29.1%</td></tr>
+      <tr><td>Ad spend per verified order</td><td class="num mono">&euro;11.21</td><td class="num mono">&euro;16.12</td><td class="num mono">-30.5%</td></tr>
+      <tr><td>Google-reported value per euro of spend</td><td class="num mono">51.77x<span class="tag na">N/A*</span></td><td class="num mono">44.33x<span class="tag na">N/A*</span></td><td class="num mono">+16.8%</td></tr>
+    </tbody></table></div>
+    <div class="section-note" style="margin-top:8px;">*Google's reported conversion value includes phone calls valued at a flat rate and does not match orders, so it is not used for profit.</div>
+  </section>
+  <section><div class="section-head"><h2>Going into next period</h2><div class="section-note">What to do next, what's being watched, and what's still open</div></div>
+    <div class="sub-head">Recommendations: where to spend more or less, based on profit</div>
+    <div class="reco-list">
+      <div class="reco"><div class="rtitle">Home Heating Oil Search: hold at &euro;100 a day and keep reading the 7 pm change</div><div class="rbody">Real Google-tagged heating oil orders were 14.6 to 16.9 a day over 5&ndash;13 December against 15.2 in 23&ndash;30 November, so stopping at 7 pm has not cost orders so far. The campaign still loses 20% to 60% of possible searches to budget on weekdays, but the &euro;120 test in November gave no extra orders beyond the seasonal rise, so I would rather free money from searches that do not convert than add budget. I will compare real orders a day with the last week of November again on 21 December.</div></div>
+      <div class="reco"><div class="rtitle">Shopping &ndash; Firewood: keep the &euro;60 budget and the &euro;0.75 bid until 21 December</div><div class="rbody">The budget alone could not add crate sales, because the campaign was not spending even the old &euro;50. With the higher bid I will read real Google-tagged oak and birch crate orders a day, and the tonne bag orders, on 21 December and tell you whether the extra spend paid for itself.</div></div>
+      <div class="reco"><div class="rtitle">Brand Search: hold at &euro;165 a day</div><div class="rbody">It cost about &euro;0.60 a click, drove most real orders and lost under 1% of its possible searches to budget in 1&ndash;13 December, so there is no case for more budget. I will recheck its loss to budget if orders keep rising into the Christmas weeks.</div></div>
+      <div class="reco"><div class="rtitle">Shopping &ndash; Heating Oil, Gas Bottle and Hardware: keep small</div><div class="rbody">Shopping &ndash; Heating Oil spent &euro;100.40 and counted one conversion, Gas Bottle &euro;119.78 and Hardware &euro;62.85 and counted almost none. The budgets are small and shop orders for gas and heating oil kept coming, so I will decide with the December monthly report rather than on thirteen days.</div></div>
+    </div>
+    <div class="sub-head">Monitoring &amp; scheduled checks</div>
+    <ul class="plain-list">
+      <li><span class="dchip">Tue Dec 15</span><span><b>Product images:</b> recount of images under 500 x 500 pixels. Google stops approving them from 31 January 2027.</span></li>
+      <li><span class="dchip">Wed Dec 16</span><span><b>Christmas plan:</b> your answer on which campaigns pause from Monday 21 December, so I can set it up by Friday 18 December.</span></li>
+      <li><span class="dchip">Fri Dec 18</span><span><b>Set-up:</b> I make the Christmas changes you confirm, and check the budgets and statuses by the end of the day.</span></li>
+      <li><span class="dchip">Mon Dec 21</span><span><b>Crate test:</b> read real Google-tagged oak and birch crate orders and tonne bag orders after the bid change, and report back.</span></li>
+      <li><span class="dchip">Mon Dec 21</span><span><b>Home Heating Oil Search:</b> read real Google-tagged orders a day against the 23&ndash;30 November rate again, and report back.</span></li>
+      <li><span class="dchip">Early January</span><span><b>December monthly report</b> for Google Ads.</span></li>
+    </ul>
+    <div class="sub-head">Open items</div>
+    <ul class="plain-list">
+      <li><span class="dchip">Open</span><span>Returns policy: Mairead sent me her answers on 3 December and asked that you confirm them. Fuel products can be returned after delivery if there is a fault, and are returned or swapped; the 14 days count from delivery; if the buyer picked the wrong product the buyer pays for the return, and if it was our mistake we arrange the collection and delivery of the correct product. I am using her answers as written to finish the policy shown in Google, unless you tell me what to change.</span></li>
+      <li><span class="dchip">Open</span><span>Delivery setting on product listings: the feed applies it to Home Heating Oil products, but new Milwaukee tools and net bags still arrive without it, so I label them by hand. It would help if the feed did it for those too. Product 34230 (Hydraulic H46AW 20 Litre) still shows &ldquo;product page unavailable&rdquo; for its free listing, so its page address needs to be checked.</span></li>
+      <li><span class="dchip">Open</span><span>Christmas plan: on 10 December I recommended pausing only Gas Bottle and the Hardware Shopping campaign (about &euro;15 a day together) from Monday 21 December and keeping Brand Search and Home Heating Oil Search on, because last year Monday 27 to Thursday 31 December was the strongest stretch. Please tell me your last delivery day before Christmas and your first day back.</span></li>
+      <li><span class="dchip">Open</span><span>Kenergy Solar: paused at your request, and no confirmed closed deal, so its estimated value per lead stays out of every total.</span></li>
+    </ul>
+  </section>
+  <div class="footer"><h3>Methodology &amp; caveats</h3><ul>
+    <li><strong>How the method works:</strong> see the <a href="reporting-methodology.html">reporting methodology</a> page.</li>
+    <li><strong>Real revenue basis:</strong> WooCommerce &ldquo;Net Sales&rdquo; column (excluding VAT and shipping), 745 valid orders for Dec 1&ndash;13 (export downloaded December 14) and 597 for Nov 1&ndash;13 (taken from the Oct 1&ndash;Nov 30 export); refunded and cancelled orders are excluded. December was checked against WooCommerce&rsquo;s own Products report for the same dates: it shows &euro;249,307.12 and the orders file &euro;248,418.21, 0.36% lower.</li>
+    <li><strong>Same period last year:</strong> Dec 1&ndash;13, 2025 from <span class="mono">wc-orders-report-export-17972044200095-2025-12-01-to-2025-12-13.csv</span>, dates checked in code 2025-12-01 to 2025-12-13, 642 rows, 636 valid orders (&euro;175,782.94), 6 refunded or cancelled rows excluded. WooCommerce&rsquo;s own Products report for the same dates shows &euro;177,077.16 and the orders file &euro;175,782.94, 0.73% lower; items sold are 766 in the Products report against 756 in the orders file. 404 of the 636 orders (64%) have a blank Product(s) field in 2025 and are treated as heating oil on the same method as 2026; this was not checked order by order. Platform spend for 2025 was pulled from Google Ads and Meta on December 14, 2026.</li>
+    <li><strong>Comparison basis:</strong> Dec 1&ndash;13 is compared with Nov 1&ndash;13, using live Google Ads data for each window&rsquo;s exact dates. Both windows are 13 days and contain two Sundays (6 and 13 December, 1 and 8 November). Thursday 10 December was an unusually busy day (it carried a Mailchimp email), so it moves the percentages.</li>
+    <li><strong>Channel attribution:</strong> orders tagged exactly &ldquo;Source: Google&rdquo; are counted as Google-driven. &ldquo;Organic: Google&rdquo; (unpaid search: 108 orders, &euro;30,495.73 in this period, against 119 and &euro;40,072.23) is never added to this total.</li>
+    <li><strong>Tagging caveat:</strong> paid Google clicks have carried tracking tags since the fix on 8 July, so &ldquo;Source: Google&rdquo; mostly means a paid click, but the tag also includes visits from the free Google Business Profile listing (46 orders, &euro;16,208.65 here, against 38 and &euro;15,213.69) and misses visitors who decline cookies. Google Analytics recorded about half of all shop orders (54% in this period, 49% in the November days). Treat the verified figure as a close estimate of Google-driven sales and a ceiling for ad-driven sales.</li>
+    <li><strong>Standing exclusion:</strong> Compost and Sand and Stones revenue tagged &ldquo;Source: Google&rdquo; is excluded (&euro;611.52 in this period), since no Google Ads campaign targets those categories.</li>
+    <li><strong>Category resolution:</strong> every order was categorised once, before any date split. A share of orders carry no product details in the export (395 of this period&rsquo;s 745, 311 of November&rsquo;s 597), almost entirely heating oil, and are resolved to Heating oil on the same verified method as every earlier report, so profit on them is at the lowest margin (10%) and cannot be overstated. Named products that fit no category are shown as revenue only.</li>
+    <li><strong>Gross profit:</strong> category margins supplied by you (heating oil 10%, firewood 25%, solid fuel 25%, gas 20%, hardware 15%, deal bundles 20%).</li>
+    <li><strong>Deal bundles:</strong> the named deals (Too Hot To Handle, Hot Momma, Beast From The East, Joanne&rsquo;s Winter Warmer, Sweating Buckets and similar) are coal, firewood and kindling mixes, not heating oil, so they are counted on their own at the 20% margin you confirmed. The Big Snow Deal contains &euro;500 of kerosene, so it stays in heating oil at 10%. Earlier reports counted some of them as heating oil, so heating oil order counts and the baselines in this report are restated on the same rule.</li>
+    <li><strong>Platform figures still maturing:</strong> Google keeps crediting conversions for a few days after a period ends, so the latest days of Google-reported figures can still rise slightly. Verified (WooCommerce) figures are not affected.</li>
+    <li><strong>Kenergy Solar:</strong> excluded from all real-profit math and every real-vs-platform ratio.</li>
+    <li><strong>Live platform data:</strong> pulled from Google Ads for both windows on December 14, 2026.</li>
+  </ul><div class="foot-meta">Kenny Fuels Google Ads &middot; Prepared by Josette</div></div>
+</div></body></html>
